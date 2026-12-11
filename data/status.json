@@ -1,19 +1,19 @@
 {
- "updated": "10 Dec 2026 10:45 AM IST",
+ "updated": "11 Dec 2026 12:48 PM IST",
  "bhav_days": 286,
- "last_date": "2026-12-09",
+ "last_date": "2026-12-10",
  "stocks_total": 3001,
- "stocks_ok": 2185,
+ "stocks_ok": 2184,
  "removed": {
   "low liquidity": 806,
-  "circuit stock": 10
+  "circuit stock": 11
  },
  "series_ok": {
-  "EQ": 2113,
-  "BE": 70,
+  "EQ": 2105,
+  "BE": 77,
   "BZ": 2
  },
- "industry_known": 1926,
+ "industry_known": 1927,
  "industries": 124,
- "deals_rows": 5629
+ "deals_rows": 5861
 }
