@@ -4379,8 +4379,8 @@ date,industry,stage
 2026-12-15,Rental & Leasing Services,base
 2026-12-15,Confectioners,running
 2026-12-15,Business Equipment & Supplies,running
-2026-12-15,IT Services,quiet
 2026-12-15,Auto Ancillary,quiet
+2026-12-15,IT Services,quiet
 2026-12-15,Pharma (Generic),quiet
 2026-12-15,Specialty Chemicals,quiet
 2026-12-15,EPC / Construction,quiet
@@ -4407,6 +4407,7 @@ date,industry,stage
 2026-12-15,Real Estate - Diversified,quiet
 2026-12-15,Auto Manufacturers,quiet
 2026-12-15,Lumber & Wood Production,quiet
+2026-12-15,Luxury Goods,quiet
 2026-12-15,Diagnostics & Research,quiet
 2026-12-15,Value Retail / Dept Stores,quiet
 2026-12-15,Conglomerates,quiet
@@ -4428,7 +4429,6 @@ date,industry,stage
 2026-12-15,Telecom Services,quiet
 2026-12-15,Utilities - Regulated Electric,quiet
 2026-12-15,Building Products & Equipment,quiet
-2026-12-15,Luxury Goods,quiet
 2026-12-15,Marine Shipping,quiet
 2026-12-15,Financial Conglomerates,quiet
 2026-12-15,Oil & Gas Refining & Marketing,quiet
